@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Robo CLARK: Early 2027 | Tea For Streets</title>
-<meta name="description" content="Robo CLARK is the CLARK sensor on wheels. Hardware in development, designed in California and built for the USA. Live R&amp;D status, first streets early 2027.">
+<title>Robo-CLARK: Early 2027 | Tea For Streets</title>
+<meta name="description" content="Robo-CLARK is a street robot built to fill potholes overnight, with a person in the loop. Hardware in development. Designed in California and built for the USA. Early 2027.">
 <meta name="theme-color" content="#08080a">
 <link rel="canonical" href="https://teaforstreets.com/roboclark">
 <meta name="robots" content="index, follow">
@@ -12,19 +12,20 @@
 <link rel="apple-touch-icon" sizes="180x180" href="https://teaforstreets.com/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tea For Streets">
-<meta property="og:title" content="Robo CLARK">
-<meta property="og:description" content="The same sensor. Now it rolls. Designed in California. Built for the USA. early 2027.">
+<meta property="og:title" content="Robo-CLARK">
+<meta property="og:description" content="Meet the night shift. Designed in California. Built for the USA. Early 2027.">
 <meta property="og:url" content="https://teaforstreets.com/roboclark">
-<meta property="og:image" content="https://teaforstreets.com/og-robo-clark.jpg">
+<meta property="og:image" content="https://teaforstreets.com/og-robotics.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Robo CLARK">
-<meta name="twitter:description" content="The same sensor. Now it rolls. Designed in California. Built for the USA. early 2027.">
-<meta name="twitter:image" content="https://teaforstreets.com/og-robo-clark.jpg">
+<meta name="twitter:title" content="Robo-CLARK">
+<meta name="twitter:description" content="Meet the night shift. Designed in California. Built for the USA. Early 2027.">
+<meta name="twitter:image" content="https://teaforstreets.com/og-robotics.jpg">
 <link rel="preload" href="/fonts.css" as="style">
 <link rel="stylesheet" href="/fonts.css">
 <link rel="stylesheet" href="/site.css">
+<link rel="preload" href="/img/robo-clark.jpg" as="image">
 <style>
 .rc-stage{position:relative;min-height:88svh;display:grid;align-items:center;overflow:hidden;background:#08080a;color:#fff}
 .rc-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:22% 50%}
@@ -33,143 +34,74 @@
 .rc-copy .kicker{color:#e6c589}
 .rc-copy h1{font-family:'Fraunces';font-weight:400;font-size:clamp(2.6rem,6.2vw,5.2rem);line-height:.98;letter-spacing:-.02em;margin:16px 0 20px;color:#fff}
 .rc-copy h1 em{font-style:italic;color:#e6c589}
-.rc-copy .lede{color:rgba(255,255,255,.78);font-size:clamp(1rem,1.3vw,1.15rem);line-height:1.6;max-width:42ch;margin:0 0 30px}
-.rc-copy .fine{font-family:'IBM Plex Mono';font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:16px}
-.rc-made{background:#08080a;color:#fff;border-top:1px solid rgba(255,255,255,.08);padding:clamp(56px,8vw,110px) 0 clamp(30px,4vw,50px)}
+.rc-copy .lede{color:rgba(255,255,255,.78);font-size:clamp(1rem,1.3vw,1.15rem);line-height:1.6;max-width:42ch;margin:0 0 26px}
+.rc-copy .fine{font-family:'IBM Plex Mono';font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:0}
+.rc-made{background:#08080a;color:#fff;border-top:1px solid rgba(255,255,255,.08);padding:clamp(56px,8vw,110px) 0 clamp(56px,7vw,96px)}
 .rc-made .kicker{color:#e6c589}
 .rc-made h2{font-family:'Fraunces';font-weight:400;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.02;letter-spacing:-.02em;margin:14px 0 18px;color:#fff}
 .rc-made p{color:rgba(255,255,255,.72);max-width:52ch;line-height:1.65;margin:0 0 40px}
-.rc-status{display:flex;gap:clamp(20px,4vw,56px);flex-wrap:wrap;padding:28px 0 0;border-top:1px solid rgba(255,255,255,.08)}
-.rc-status b{display:block;font-family:'Fraunces';font-weight:400;font-size:1.5rem;color:#fff}
-.rc-status span{font-family:'IBM Plex Mono';font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.rc-facts{display:flex;gap:clamp(20px,4vw,56px);flex-wrap:wrap;padding:28px 0 0;border-top:1px solid rgba(255,255,255,.08)}
+.rc-facts b{display:block;font-family:'Fraunces';font-weight:400;font-size:1.5rem;color:#fff}
+.rc-facts span{font-family:'IBM Plex Mono';font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
 @media (max-width:760px){.rc-stage{align-items:end;min-height:80svh}.rc-stage img{object-position:35% 30%;opacity:.8}.rc-copy{margin:0}}
-.rc-mini{max-width:460px;margin:4px 0 0}
-.rc-mini-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:'IBM Plex Mono';font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.62)}
-.rc-mini-top b{color:#e6c589;font-weight:500}
-.rc-mini-bar{position:relative;height:3px;margin:12px 0 14px;background:rgba(255,255,255,.12);border-radius:3px;overflow:visible}
-.rc-mini-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:linear-gradient(90deg,#b8923f,#e6c589)}
-.rc-mini-bar em{position:absolute;top:50%;width:9px;height:9px;border-radius:50%;background:#e6c589;transform:translate(-50%,-50%);box-shadow:0 0 0 4px rgba(230,197,137,.18)}
-.rc-mini-now{font-size:1rem;color:#fff;line-height:1.4}
-.rc-mini-now small{display:block;color:rgba(255,255,255,.6);font-size:.86rem}
-.rc-mini .btn{margin-top:18px}
-.rc-prog{background:#08080a;color:#fff;border-top:1px solid rgba(255,255,255,.08);padding:clamp(56px,8vw,110px) 0 clamp(40px,6vw,80px)}
-.rc-prog .kicker{color:#e6c589}
-.rc-prog h2{font-family:'Fraunces';font-weight:400;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.02;letter-spacing:-.02em;margin:14px 0 14px;color:#fff}
-.rc-prog .sub{color:rgba(255,255,255,.7);max-width:56ch;line-height:1.65;margin:0}
-.rc-prog-head{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
-.rc-big{text-align:right}
-.rc-big b{display:block;font-family:'Fraunces';font-weight:300;font-size:clamp(3.4rem,7vw,6rem);line-height:.9;letter-spacing:-.03em;color:#e6c589}
-.rc-big>span{display:block;font-family:'IBM Plex Mono';font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:10px}
-.rc-rail{position:relative;display:grid;grid-template-columns:repeat(8,1fr);gap:0;margin-top:8px}
-.rc-rail:before{content:"";position:absolute;left:calc(100%/16);right:calc(100%/16);top:11px;height:1px;background:rgba(255,255,255,.14)}
-.rc-rail .fill{position:absolute;left:calc(100%/16);top:11px;height:1px;background:linear-gradient(90deg,#b8923f,#e6c589)}
-.rc-step{position:relative;padding:0 8px;text-align:center}
-.rc-dot{position:relative;z-index:1;width:22px;height:22px;margin:0 auto;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:#08080a;display:grid;place-items:center}
-.rc-dot svg{width:11px;height:11px;fill:none;stroke:#08080a;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.rc-step.done .rc-dot{background:#e6c589;border-color:#e6c589}
-.rc-step.now .rc-dot{border-color:#e6c589;box-shadow:0 0 0 5px rgba(230,197,137,.14)}
-.rc-step.now .rc-dot:after{content:"";width:8px;height:8px;border-radius:50%;background:#e6c589;animation:rcPulse 2.2s ease-in-out infinite}
-@keyframes rcPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.6);opacity:.55}}
-.rc-step .n{display:block;margin-top:16px;font-family:'IBM Plex Mono';font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.42)}
-.rc-step .t{display:block;margin-top:6px;font-size:.84rem;line-height:1.35;color:rgba(255,255,255,.55)}
-.rc-step.done .t{color:#fff}
-.rc-step.now .t{color:#e6c589}
-.rc-step .s{display:block;margin-top:8px;font-family:'IBM Plex Mono';font-size:.56rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.35)}
-.rc-step.done .s{color:rgba(230,197,137,.75)}
-.rc-step.now .s{color:#e6c589}
-.rc-phases{display:grid;grid-template-columns:2fr 3fr 3fr;gap:0;margin-top:clamp(28px,4vw,44px);border-top:1px solid rgba(255,255,255,.08)}
-.rc-phase{padding:18px 8px 0;font-family:'IBM Plex Mono';font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.4);text-align:center}
-.rc-phase b{color:rgba(255,255,255,.75);font-weight:500}
-.rc-phase+.rc-phase{border-left:1px solid rgba(255,255,255,.08)}
-.rc-upd{margin-top:clamp(28px,4vw,40px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:'IBM Plex Mono';font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.45)}
-.rc-upd b{color:rgba(255,255,255,.75);font-weight:500}
-@media (max-width:860px){.rc-prog-head{grid-template-columns:1fr}.rc-big{text-align:left}.rc-rail{grid-template-columns:1fr;gap:0}.rc-rail:before,.rc-rail .fill{display:none}.rc-step{display:grid;grid-template-columns:22px 1fr auto;gap:0 14px;text-align:left;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);align-items:center}.rc-dot{margin:0}.rc-step .n{display:none}.rc-step .t{margin:0;font-size:.95rem}.rc-step .s{margin:0}.rc-phases{display:none}}
-.rc-n{font-style:normal}
-.rc-mini-bar i{width:0;transition:width 1.4s cubic-bezier(.22,1,.36,1)}
-.rc-mini-bar em{left:0;transition:left 1.4s cubic-bezier(.22,1,.36,1)}
-.rc-mini-bar s{position:absolute;top:-1px;bottom:-1px;left:-30%;width:30%;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45),rgba(255,255,255,0));animation:rcSheen 3.2s ease-in-out 1.6s infinite;mix-blend-mode:screen;pointer-events:none}
-@keyframes rcSheen{0%{left:-30%;opacity:0}10%{opacity:1}45%{left:100%;opacity:0}100%{left:100%;opacity:0}}
-.rc-rail .fill{width:0;transition:width 1.6s cubic-bezier(.22,1,.36,1) .2s}
-.rc-step .rc-dot,.rc-step .t,.rc-step .s,.rc-step .n{opacity:0;transform:translateY(6px);transition:opacity .5s ease,transform .5s ease,background .3s,border-color .3s}
-.rc-step.lit .rc-dot,.rc-step.lit .t,.rc-step.lit .s,.rc-step.lit .n{opacity:1;transform:none}
-.rc-step.done .rc-dot{transform:scale(.6)}
-.rc-step.done.lit .rc-dot{transform:scale(1);transition:opacity .5s ease,transform .55s cubic-bezier(.34,1.56,.64,1)}
-@media (prefers-reduced-motion:reduce){.rc-mini-bar i,.rc-mini-bar em,.rc-rail .fill,.rc-step *{transition:none!important}.rc-mini-bar s,.rc-step.now .rc-dot:after{animation:none!important}}
+@media (max-width:860px){.rc-facts span{font-size:.64rem}.rc-copy .fine{font-size:.64rem}}
 </style>
 </head>
+
 <body class="r-robo" data-route="/roboclark">
 <a href="#main" class="skip">Skip to content</a>
-<header class="gnav" id="gnav">
+
+<header class="gnav on-dark" id="gnav">
   <div class="wrap gnav-in">
     <a class="brand" href="/"><img src="/img/tfs-logo-mark.png" alt="" width="256" height="252"> Tea For Streets</a>
     <nav aria-label="Primary">
       <a href="/" data-route="/">Home</a>
-      <a href="/roboclark" data-route="/roboclark">Robo-CLARK</a>
-      <a href="/articles/">Articles</a>
-      <a href="/about">About Us</a>
-      <button class="dd-btn" id="ddBtn" type="button" aria-expanded="false" aria-controls="dd">More <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
-  <div class="dd" id="dd" role="region" aria-label="More">
-    <div class="wrap">
-      <div class="dd-in">
-        <a class="dd-item" href="/clark-app"><img src="/img/thumb-app.jpg" alt=""><div><div class="dd-name">CLARK App</div><div class="dd-line">Report a street problem in one sentence.</div><span class="dd-state">Available now</span></div></a>
-        <a class="dd-item" href="/clark-atlas"><img src="/img/thumb-atlas.jpg" alt=""><div><div class="dd-name">CLARK ATLAS</div><div class="dd-line">A scored condition report for the blocks around you.</div><span class="dd-state">Available now</span></div></a>
-        <a class="dd-item" href="/clark-pod"><img src="/img/thumb-pod.jpg" alt=""><div><div class="dd-name">CLARK POD</div><div class="dd-line">Being built to read the street from vehicles already on the road.</div><span class="dd-state">Available now</span></div></a>
-      </div>
-      <div class="dd-foot"><span><b>Three entry points. One shared ecosystem.</b></span></div>
-    </div>
-  </div>
+      <a href="/roboclark" data-route="/roboclark" aria-current="page">Robo-CLARK</a>
+      <a href="/about" data-route="/about">About Us</a>
+      <span class="dd-wrap">
+        <button class="dd-btn" id="ddBtn" type="button" aria-expanded="false" aria-controls="dd">More <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="dd dd-pop" id="dd" role="region" aria-label="More">
+          <div class="dd-card">
+            <a href="/articles/"><span class="dd-name">Articles</span><span class="dd-line">Spill the tea. Notes from the street.</span></a>
+            <a href="/contact"><span class="dd-name">Contact</span><span class="dd-line">Reach the team in Marina del Rey.</span></a>
+          </div>
+        </div>
+      </span>
     </nav>
     <div class="gnav-right">
-      <button type="button" class="btn btn-gold btn-sm dm-open" data-t="See CLARK on your streets." data-s="Twenty minutes on a video call. Bring an address you are responsible for and we will start there." data-b="Book the demo">Book a demo</button>
       <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><i></i></button>
     </div>
   </div>
   <div class="mmenu" id="mmenu">
     <a href="/">Home</a>
     <a href="/roboclark">Robo-CLARK</a>
-    <a href="/articles/">Articles</a>
     <a href="/about">About Us</a>
     <button class="mm-acc" id="mmAcc" type="button" aria-expanded="false">More <span>+</span></button>
-    <div class="mm-sub" id="mmSub">
-      <a href="/clark-app"><img src="/img/thumb-app.jpg" alt=""><span>CLARK App<small>Available now</small></span></a>
-      <a href="/clark-atlas"><img src="/img/thumb-atlas.jpg" alt=""><span>CLARK ATLAS<small>Available now</small></span></a>
-      <a href="/clark-pod"><img src="/img/thumb-pod.jpg" alt=""><span>CLARK POD<small>Available now</small></span></a>
+    <div class="mm-sub mm-text" id="mmSub">
+      <a href="/articles/">Articles</a>
+      <a href="/contact">Contact</a>
     </div>
-    <button type="button" class="btn btn-gold dm-open" data-t="See CLARK on your streets." data-s="Twenty minutes on a video call. Bring an address you are responsible for and we will start there." data-b="Book the demo">Book a demo</button>
   </div>
 </header>
 <main id="main">
 <div class="page" data-route="/roboclark">
 
-<section class="rc-stage" aria-label="Robo CLARK">
-  <img src="/img/robo-clark.jpg" alt="Robo CLARK, a small street robot with a sensor mast and a repair arm, rim-lit in gold on wet asphalt">
+<section class="rc-stage" aria-label="Robo-CLARK">
+  <img src="/img/robo-clark.jpg" alt="Robo-CLARK, a small street robot, rim-lit in gold on wet asphalt" width="1694" height="929">
   <div class="rc-copy">
     <span class="kicker">Hardware in Development &middot; Early 2027</span>
-    <h1>The same sensor.<br>Now it <em>rolls.</em></h1>
+    <h1>Meet the<br><em>night shift.</em></h1>
     <p class="lede">Robo-CLARK walks the walk, and fills the potholes while you sleep.</p>
-    <div class="rc-mini" id="rcMini"></div>
     <p class="fine">Designed in California. Built for the USA.</p>
   </div>
 </section>
 
-<section class="rc-prog" id="progress" aria-label="Robo-CLARK development status">
-  <div class="wrap">
-    <div class="rc-prog-head">
-      <div><span class="kicker">Live Development Status</span><h2>See it build. In real time.</h2><p class="sub">From initial specification to the first public demonstration, follow Robo-CLARK across eight critical milestones. When the work moves, this page moves.</p></div>
-      <div class="rc-big"><b id="rcPct"></b><span id="rcCount"></span></div>
-    </div>
-    <div class="rc-rail" id="rcRail"></div>
-    <div class="rc-phases"><div class="rc-phase"><b>Define</b> &middot; 01 to 02</div><div class="rc-phase"><b>Build</b> &middot; 03 to 05</div><div class="rc-phase"><b>Prove</b> &middot; 06 to 08</div></div>
-  </div>
-</section>
-
-<section class="rc-made" aria-label="Where it is made">
+<section class="rc-made" aria-label="Our commitment">
   <div class="wrap">
     <span class="kicker">Our commitment</span>
     <h2>Human-in-the-loop.<br>Working Midnight to Sunrise.</h2>
-    <p>Nobody wants the night shift. CLARK was engineered from the ground up to own it.</p>
-    <div class="rc-status">
-      <div><b>In development</b><span>Current stage</span></div>
+    <p>Nobody wants the night shift. Robo-CLARK was engineered from the ground up to own it.</p>
+    <div class="rc-facts">
       <div><b>Marina del Rey</b><span>Designed and assembled</span></div>
       <div><b>Los Angeles</b><span>First streets</span></div>
       <div><b>Early 2027</b><span>First streets open</span></div>
@@ -179,12 +111,13 @@
 
 </div>
 </main>
+
 <footer>
   <div class="wrap">
     <div class="fgrid">
       <div>
         <div class="big"><img src="/img/tfs-logo-mark.png" alt="" width="256" height="252"> Tea For Streets</div>
-        <p class="tagl">An infrastructure-intelligence company.</p>
+        <p class="tagl">A stealth robotics company.</p>
       </div>
       <div><h4>Office</h4><a href="https://www.google.com/maps/search/?api=1&amp;query=4676+Admiralty+Way+Suite+503+Marina+del+Rey+CA+90292" target="_blank" rel="noopener">4676 Admiralty Way, Suite 503<br>Marina del Rey, CA 90292</a><a href="tel:+15626505020">562-650-5020</a></div>
       <div><h4>Company</h4><a href="/about">About Us</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a></div>
@@ -192,93 +125,7 @@
     <div class="fbottom"><span>&copy; 2026 TFS Live, Inc.</span><span>Every great city deserves great streets.</span></div>
   </div>
 </footer>
-<div class="dm-backdrop" id="dmBackdrop" hidden></div>
-<div class="dm" id="dm" role="dialog" aria-modal="true" aria-labelledby="dmTitle" tabindex="-1" hidden>
-  <button class="dm-x" id="dmClose" type="button" aria-label="Close">&times;</button>
-  <div id="dmStepForm">
-    <span class="kicker" id="dmKicker">Book a demo</span>
-    <h2 id="dmTitle">See CLARK on your streets.</h2>
-    <p class="dm-sub" id="dmSub">Twenty minutes on a video call.</p>
-    <form id="dmForm" novalidate>
-      <div class="dm-field">
-        <div class="dm-label"><span>I'm with a</span></div>
-        <div class="seg" role="radiogroup" aria-label="Organization type">
-          <label><input type="radio" name="role" value="Public agency" checked><span>Public agency</span></label>
-          <label><input type="radio" name="role" value="Company"><span>Company</span></label>
-          <label><input type="radio" name="role" value="Prime or partner"><span>Prime or partner</span></label>
-          <label><input type="radio" name="role" value="Other"><span>Other</span></label>
-        </div>
-      </div>
-      <div class="dm-field">
-        <div class="dm-label"><span>Pick a time</span><small>Pacific · 20 min</small></div>
-        <div class="days" id="days"></div>
-        <button type="button" class="slot-alt" id="slotAlt" aria-pressed="false">None of these work. Email me a few times.</button>
-      </div>
-      <div class="dm-grid">
-        <label class="dm-input" id="fName"><span>Name</span><input id="dmName" name="name" autocomplete="name" placeholder="Full name"></label>
-        <label class="dm-input" id="fEmail"><span>Work email</span><input id="dmEmail" name="email" type="email" autocomplete="email" placeholder="name@organization.org"></label>
-        <label class="dm-input full" id="fAddr"><span>An address you're responsible for <small>(optional)</small></span><input id="dmAddr" name="address" autocomplete="street-address" placeholder="We'll open the call there"></label>
-      </div>
-      <input class="dm-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="dm-foot">
-        <p class="dm-err" id="dmErr" role="alert"></p>
-        <button class="btn btn-gold dm-go" id="dmSubmit" type="submit">Book the demo</button>
-        <p class="dm-fine">We confirm by email with a calendar invite and the video link.</p>
-      </div>
-    </form>
-  </div>
-  <div id="dmStepDone" hidden>
-    <div class="dm-check">&#10003;</div>
-    <span class="kicker">Request received</span>
-    <h2>We'll send the invite.</h2>
-    <p class="dm-when" id="dmWhen"></p>
-    <p class="dm-sub" id="dmAt" hidden></p>
-    <p class="dm-sub">It comes from <b>support@teaforstreets.app</b> with a video link.</p>
-    <button class="btn btn-gold dm-go" type="button" id="dmDone">Done</button>
-  </div>
-</div>
-<script>
-/* Robo-CLARK R&D status. Edit this list as work moves: status is done | now | next. Everything else updates itself. */
-(function(){
-  var STEPS=[
-    {t:'Robot specification',s:'done'},
-    {t:'Task scenarios validated',s:'done'},
-    {t:'Demonstration environment',s:'now'},
-    {t:'Task programming',s:'done'},
-    {t:'Product site',s:'done'},
-    {t:'Test and refine',s:'next'},
-    {t:'Demonstration film',s:'next'},
-    {t:'First public demonstration',s:'next'}
-  ];
-  var PCT=65; /* overall progress shown, includes partial credit for the milestone in progress */
-  var done=STEPS.filter(function(x){return x.s==='done'}).length, total=STEPS.length, pct=PCT;
-  var now=STEPS.filter(function(x){return x.s==='now'})[0], next=STEPS.filter(function(x){return x.s==='next'})[0];
-  var label={done:'Complete',now:'In progress',next:'Up next'};
-  var check='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-  var mini=document.getElementById('rcMini');
-  if(mini) mini.innerHTML='<div class="rc-mini-top"><span>R&amp;D progress</span><b><span class="rc-n" data-to="'+pct+'">0</span>% &middot; '+done+' of '+total+' milestones</b></div><div class="rc-mini-bar"><i class="rc-anim" data-w="'+pct+'"></i><em class="rc-anim-l" data-w="'+pct+'"></em><s></s></div><div class="rc-mini-now">'+(now?'Now: '+now.t:'All milestones complete')+(next?'<small>Next: '+next.t+'</small>':'')+'</div><a class="btn btn-gold" href="#progress">See where we are</a>';
-  var lastDone=-1; STEPS.forEach(function(x,i){ if(x.s==='done') lastDone=i; });
-  var rail=document.getElementById('rcRail');
-  if(rail) rail.innerHTML='<div class="fill" data-w="calc((100% - 100%/'+total+') * '+(Math.max(lastDone,0)/(total-1))+')"></div>'+STEPS.map(function(x,i){ return '<div class="rc-step '+x.s+'"><div class="rc-dot">'+(x.s==='done'?check:'')+'</div><span class="n">'+(i<9?'0':'')+(i+1)+'</span><span class="t">'+x.t+'</span><span class="s">'+label[x.s]+'</span></div>'; }).join('');
-  var el; if(el=document.getElementById('rcPct')) el.innerHTML='<i class="rc-n" data-to="'+pct+'">0</i>%'; if(el=document.getElementById('rcCount')) el.textContent=done+' of '+total+' complete';
-  /* motion: count up, fill the bars, light the milestones in order */
-  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function ease(t){return 1-Math.pow(1-t,3)}
-  function count(n){ var to=+n.getAttribute('data-to'), t0=null; if(reduce){n.textContent=to;return;} function f(ts){ if(!t0)t0=ts; var k=Math.min(1,(ts-t0)/1400); n.textContent=Math.round(ease(k)*to); if(k<1)requestAnimationFrame(f);} requestAnimationFrame(f); }
-  function play(root){
-    if(root.getAttribute('data-played')) return; root.setAttribute('data-played','1');
-    root.querySelectorAll('.rc-n').forEach(count);
-    root.querySelectorAll('.rc-anim').forEach(function(b){ b.style.width=b.getAttribute('data-w')+'%'; });
-    root.querySelectorAll('.rc-anim-l').forEach(function(b){ b.style.left=b.getAttribute('data-w')+'%'; });
-    root.querySelectorAll('.fill').forEach(function(b){ b.style.width=b.getAttribute('data-w'); });
-    root.querySelectorAll('.rc-step').forEach(function(st,i){ setTimeout(function(){ st.classList.add('lit'); }, reduce?0:140*i+200); });
-  }
-  if(reduce){ play(document.body); return; }
-  var targets=[mini, document.getElementById('progress')].filter(Boolean);
-  if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ play(e.target); io.unobserve(e.target); } }); },{threshold:.35}); targets.forEach(function(t){ io.observe(t); }); }
-  else targets.forEach(play);
-})();
-</script>
+
 <script src="/site.js" defer></script>
 <script data-goatcounter="https://teaforstreets.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
